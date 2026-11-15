@@ -118,7 +118,7 @@ scripts/render_resume.py ──▶ .html ──▶ scripts/html2pdf.mjs (browser
 ### 4.1 Get the folder
 ```bash
 mkdir -p ~/projects && cd ~/projects
-git clone https://github.com/imajij/do_waqt_ki_roti.git internship-engine
+git clone https://github.com/Zintara-studio/do_waqt_ki_roti.git internship-engine
 cd internship-engine
 cp memory/preferences.example.md memory/preferences.md          # fill in, or let Claude do it on first run
 cp resumes/master/master.example.json resumes/master/master.json # Claude builds the real one from your resume
